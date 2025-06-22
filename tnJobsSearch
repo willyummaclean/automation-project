@@ -1,0 +1,15 @@
+Log of steps to review
+day 1
+1. Didn't know what library to use to scrape data - beautiful soup was first search result
+2. Looked at documentation - considered proper html parser
+3. Examined url of job search on tn.gov 
+4. got initial steps from google and comparing them with beautiful soup documentation
+
+day 2 
+5. Corrected python interpreter and reran virtual enviroment command to ensure bs4 import worked
+6. unsure if request is going through from printed output ... updating user agent
+7. absence of user agent in the headers was the issue 
+8. looking into html5lib to figure out how to target the job titles 
+
+day 3
+9. 
