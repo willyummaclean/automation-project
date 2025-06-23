@@ -12,4 +12,19 @@ day 2
 8. looking into html5lib to figure out how to target the job titles 
 
 day 3
-9. 
+9. using html5lib docs to research how to serialize or filter content
+10. difficult to see how to achieve desired results from reviewing documentation. asking claude 
+    How can I use html5lib to return only <a> tags with href ? 
+    How can I use html5lib to target divs with  
+    class="jobs-section__item padded-v-small"
+    and return the text in an <a> tag which is nested?
+
+day 4 
+11. used response from claude to add select statement to only return the job titles and links 
+12. stopped returning data checking user agent string with claude:
+    I'm writing a python program that is using a user-agent string to scrape data with beautiful soup. the current one I'm using has been inconsistent:
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3.1 Safari/605.1.15"
+    I'm running mac os 12.7.1 
+    could that be part of the problem?
+13. Needed to update user agent string and add more headers to bypass anti-bot mechanisms 
+
