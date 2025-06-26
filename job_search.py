@@ -1,6 +1,7 @@
-import requests
+import asyncio
 from bs4 import BeautifulSoup
-
+from playwright.sync_api import sync_playwright
+import requests
 
 headers = {
     'User-Agent': "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
@@ -16,14 +17,10 @@ soup = BeautifulSoup(response.content, 'html5lib')
 links = soup.select('div.jobs-section__item.padded-v-small a')
 jobs = []
 for link in links:
-        # link = div.find('a')
-        # if link:
-            jobs.append({
-                'title': link.get_text(strip=True),
-                'url': link.get('href')
-            })
-
-
-#print(soup)
-# print(links)
+    jobs.append({'title': link.get_text(strip=True),'url': link.get('href') })
+    
+print(soup)
 print(jobs)
+
+
+

@@ -28,3 +28,12 @@ day 4
     could that be part of the problem?
 13. Needed to update user agent string and add more headers to bypass anti-bot mechanisms 
 
+day 5 
+14. code doesn't consistently return expected output... investigating
+15. searched for 'just a moment' html ... may be cloudflare 
+16. looking into options to bypass cloudflare: selenium, Selenium, Playwright, and Puppeteer
+17. reading Playwright tutorial for python
+18. asking claude to alter basic script from oxylabs to access tn.gov careers page
+19. 
+
+day 6
