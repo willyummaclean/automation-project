@@ -6,7 +6,7 @@ day 1
 4. got initial steps from google and comparing them with beautiful soup documentation
 
 day 2 
-5. Corrected python interpreter and reran virtual enviroment command to ensure bs4 import worked
+5. Corrected python interpreter and reran virtual environment command to ensure bs4 import worked
 6. unsure if request is going through from printed output ... updating user agent
 7. absence of user agent in the headers was the issue 
 8. looking into html5lib to figure out how to target the job titles 
@@ -34,6 +34,5 @@ day 5
 16. looking into options to bypass cloudflare: selenium, Selenium, Playwright, and Puppeteer
 17. reading Playwright tutorial for python
 18. asking claude to alter basic script from oxylabs to access tn.gov careers page
-19. 
 
-day 6
+
